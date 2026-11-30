@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#9ed9ff"/>
+      <stop offset="1" stop-color="#eef8ff"/>
+    </linearGradient>
+    <linearGradient id="fur" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#b07a4a"/>
+      <stop offset="1" stop-color="#8a5a33"/>
+    </linearGradient>
+  </defs>
+
+  <!-- sky and clouds -->
+  <rect width="800" height="500" fill="url(#sky)"/>
+  <circle cx="720" cy="70" r="40" fill="#ffe27a"/>
+  <circle cx="720" cy="70" r="56" fill="#ffe27a" opacity="0.25"/>
+  <g fill="#ffffff" opacity="0.9">
+    <ellipse cx="300" cy="60" rx="64" ry="20"/>
+    <ellipse cx="340" cy="50" rx="40" ry="16"/>
+    <ellipse cx="560" cy="440" rx="80" ry="22"/>
+    <ellipse cx="610" cy="430" rx="50" ry="18"/>
+  </g>
+
+  <!-- client messages drifting in -->
+  <g font-family="Courier New, monospace" font-size="15" fill="#2b2b2b">
+    <g transform="translate(22 120) rotate(-4)">
+      <rect width="196" height="40" rx="12" fill="#ffffff" stroke="#9fb3c8" stroke-width="3"/>
+      <path d="M150 38 L 168 58 L 172 38 Z" fill="#ffffff" stroke="#9fb3c8" stroke-width="3" stroke-linejoin="round"/>
+      <rect x="148" y="34" width="26" height="6" fill="#ffffff"/>
+      <text x="98" y="26" text-anchor="middle">gasUsed mismatch</text>
+    </g>
+    <g transform="translate(30 250) rotate(3)">
+      <rect width="190" height="40" rx="12" fill="#ffffff" stroke="#9fb3c8" stroke-width="3"/>
+      <path d="M150 38 L 168 58 L 172 38 Z" fill="#ffffff" stroke="#9fb3c8" stroke-width="3" stroke-linejoin="round"/>
+      <rect x="148" y="34" width="26" height="6" fill="#ffffff"/>
+      <text x="95" y="26" text-anchor="middle">nonce at maximum</text>
+    </g>
+    <g transform="translate(40 370) rotate(-2)">
+      <rect width="230" height="40" rx="12" fill="#ffffff" stroke="#9fb3c8" stroke-width="3"/>
+      <path d="M180 38 L 198 58 L 202 38 Z" fill="#ffffff" stroke="#9fb3c8" stroke-width="3" stroke-linejoin="round"/>
+      <rect x="178" y="34" width="26" height="6" fill="#ffffff"/>
+      <text x="115" y="26" text-anchor="middle">Timestamp is not...</text>
+    </g>
+  </g>
+
+  <!-- dotted flight path -->
+  <path d="M235 300 C 270 270, 300 250, 330 236" fill="none" stroke="#ffffff" stroke-width="4" stroke-dasharray="2 12" stroke-linecap="round"/>
+
+  <!-- the flying capybara -->
+  <g transform="translate(300 130)">
+    <!-- back wing -->
+    <path d="M70 40 C 40 -30, 130 -40, 140 30 Z" fill="#f4f8ff" stroke="#9fb3c8" stroke-width="3"/>
+    <!-- body -->
+    <ellipse cx="100" cy="85" rx="95" ry="55" fill="url(#fur)"/>
+    <!-- legs tucked -->
+    <ellipse cx="55" cy="132" rx="16" ry="10" fill="#7a4d2b"/>
+    <ellipse cx="140" cy="134" rx="16" ry="10" fill="#7a4d2b"/>
+    <!-- head -->
+    <path d="M165 50 C 215 40, 250 70, 245 100 C 240 125, 200 128, 170 118 Z" fill="url(#fur)"/>
+    <ellipse cx="236" cy="96" rx="14" ry="12" fill="#6b4226"/>
+    <ellipse cx="240" cy="92" rx="4" ry="3" fill="#2b1a10"/>
+    <circle cx="206" cy="74" r="6" fill="#2b1a10"/>
+    <circle cx="208" cy="72" r="2" fill="#ffffff"/>
+    <ellipse cx="184" cy="52" rx="10" ry="7" fill="#6b4226"/>
+    <path d="M218 108 Q 228 114 236 108" fill="none" stroke="#2b1a10" stroke-width="2" stroke-linecap="round"/>
+    <!-- reading glasses -->
+    <circle cx="206" cy="74" r="13" fill="#ffffff" fill-opacity="0.25" stroke="#3b3b3b" stroke-width="3"/>
+    <path d="M193 72 L 180 66" stroke="#3b3b3b" stroke-width="3" stroke-linecap="round"/>
+    <!-- front wing -->
+    <path d="M90 60 C 60 -20, 175 -25, 170 55 Z" fill="#ffffff" stroke="#9fb3c8" stroke-width="3"/>
+    <path d="M110 30 Q 130 18 150 28 M108 45 Q 132 34 158 44" fill="none" stroke="#c9d6e3" stroke-width="3" stroke-linecap="round"/>
+    <!-- the open mapper book, held in front -->
+    <g transform="translate(160 120) rotate(-8)">
+      <path d="M0 0 Q 40 -14 80 0 L 80 54 Q 40 40 0 54 Z" fill="#2f6fb5" stroke="#1d4a7c" stroke-width="3"/>
+      <path d="M6 4 Q 40 -8 74 4 L 74 48 Q 40 36 6 48 Z" fill="#fdfbf3"/>
+      <line x1="40" y1="-4" x2="40" y2="42" stroke="#c9b98f" stroke-width="2"/>
+      <text x="40" y="24" font-family="Helvetica, Arial, sans-serif" font-size="12" font-weight="bold" fill="#1d4a7c" text-anchor="middle">mapper</text>
+    </g>
+  </g>
+
+  <!-- exception tags fluttering out -->
+  <g font-family="Courier New, monospace" font-size="14" font-weight="bold" fill="#5a3d00">
+    <g transform="translate(560 150) rotate(8)">
+      <path d="M0 0 L 196 0 L 196 34 L 0 34 L -16 17 Z" fill="#ffcc1a" stroke="#c99a00" stroke-width="3" stroke-linejoin="round"/>
+      <circle cx="-4" cy="17" r="4" fill="#fff6d6" stroke="#c99a00" stroke-width="2"/>
+      <text x="98" y="23" text-anchor="middle">INVALID_GAS_USED</text>
+    </g>
+    <g transform="translate(590 240) rotate(-5)">
+      <path d="M0 0 L 150 0 L 150 34 L 0 34 L -16 17 Z" fill="#ffcc1a" stroke="#c99a00" stroke-width="3" stroke-linejoin="round"/>
+      <circle cx="-4" cy="17" r="4" fill="#fff6d6" stroke="#c99a00" stroke-width="2"/>
+      <text x="75" y="23" text-anchor="middle">NONCE_IS_MAX</text>
+    </g>
+    <g transform="translate(548 330) rotate(4)">
+      <path d="M0 0 L 230 0 L 230 34 L 0 34 L -16 17 Z" fill="#ffcc1a" stroke="#c99a00" stroke-width="3" stroke-linejoin="round"/>
+      <circle cx="-4" cy="17" r="4" fill="#fff6d6" stroke="#c99a00" stroke-width="2"/>
+      <text x="115" y="23" text-anchor="middle">TIMESTAMP_OLDER...</text>
+    </g>
+  </g>
+</svg>
