@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8fd0f5"/>
+      <stop offset="1" stop-color="#eaf7ff"/>
+    </linearGradient>
+    <radialGradient id="fur" cx="0.45" cy="0.35" r="0.75">
+      <stop offset="0" stop-color="#b07a45"/>
+      <stop offset="1" stop-color="#8a5a2e"/>
+    </radialGradient>
+    <linearGradient id="gilt" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f6d365"/>
+      <stop offset="1" stop-color="#d4a017"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="500" fill="url(#sky)"/>
+
+  <!-- sun -->
+  <circle cx="90" cy="80" r="44" fill="#ffe27a"/>
+  <circle cx="90" cy="80" r="60" fill="#ffe27a" opacity="0.25"/>
+
+  <!-- clouds -->
+  <g fill="#ffffff" opacity="0.95">
+    <circle cx="300" cy="64" r="20"/><circle cx="326" cy="52" r="26"/>
+    <circle cx="354" cy="64" r="19"/><rect x="284" y="64" width="88" height="20" rx="10"/>
+    <circle cx="660" cy="440" r="24"/><circle cx="690" cy="428" r="30"/>
+    <circle cx="722" cy="442" r="22"/><rect x="640" y="442" width="104" height="22" rx="11"/>
+    <circle cx="80" cy="430" r="22"/><circle cx="108" cy="420" r="28"/>
+    <circle cx="136" cy="432" r="20"/><rect x="62" y="432" width="92" height="20" rx="10"/>
+  </g>
+
+  <!-- speed lines -->
+  <g stroke="#ffffff" stroke-width="6" stroke-linecap="round" opacity="0.85">
+    <line x1="30" y1="250" x2="120" y2="250"/>
+    <line x1="50" y1="290" x2="150" y2="290"/>
+    <line x1="40" y1="330" x2="110" y2="330"/>
+  </g>
+
+  <g transform="rotate(-5 400 300)">
+    <!-- back wing -->
+    <path d="M 335 252 C 305 192 255 142 192 138 C 220 156 222 168 208 179 C 240 183 250 194 236 207 C 268 210 276 222 264 236 C 292 236 310 245 322 262 Z"
+          fill="#e7eef6" stroke="#c3cfdc" stroke-width="3"/>
+
+    <!-- legs -->
+    <g fill="#7c5029">
+      <rect x="232" y="370" width="28" height="44" rx="13"/>
+      <rect x="276" y="376" width="28" height="44" rx="13"/>
+      <rect x="362" y="376" width="28" height="44" rx="13"/>
+      <rect x="402" y="368" width="28" height="44" rx="13"/>
+    </g>
+
+    <!-- body -->
+    <ellipse cx="320" cy="320" rx="152" ry="84" fill="url(#fur)"/>
+    <ellipse cx="335" cy="362" rx="108" ry="36" fill="#bf8b55" opacity="0.7"/>
+    <path d="M 220 280 q 12 -10 24 0 M 270 262 q 12 -10 24 0 M 200 325 q 12 -10 24 0" stroke="#7c5029" stroke-width="3" fill="none" stroke-linecap="round" opacity="0.6"/>
+
+    <!-- head -->
+    <rect x="398" y="228" width="142" height="118" rx="48" fill="url(#fur)"/>
+    <rect x="488" y="262" width="80" height="80" rx="32" fill="#8d5d30"/>
+    <circle cx="438" cy="230" r="17" fill="#7c5029"/>
+    <circle cx="438" cy="231" r="8" fill="#55341a"/>
+    <!-- eye, calm -->
+    <path d="M 488 276 q 9 -8 18 0" stroke="#1d120a" stroke-width="4" fill="none" stroke-linecap="round"/>
+    <ellipse cx="558" cy="284" rx="10" ry="7" fill="#3b2614"/>
+    <path d="M 534 320 q 11 9 24 0" stroke="#3b2614" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+    <ellipse cx="515" cy="308" rx="13" ry="7.5" fill="#f08c8c" opacity="0.55"/>
+
+    <!-- front wing -->
+    <path d="M 315 256 C 275 196 218 154 148 156 C 178 172 182 184 166 196 C 202 198 212 210 196 223 C 232 225 242 237 228 251 C 260 250 286 256 308 272 Z"
+          fill="#ffffff" stroke="#c3cfdc" stroke-width="3"/>
+
+    <!-- the frame, held up in the front paws -->
+    <g transform="rotate(6 650 250)">
+      <rect x="572" y="150" width="170" height="190" rx="6" fill="url(#gilt)" stroke="#b8860b" stroke-width="4"/>
+      <rect x="590" y="168" width="134" height="154" fill="#fdf6e3"/>
+      <!-- the defused bomb inside -->
+      <circle cx="657" cy="258" r="38" fill="#3a3a3a"/>
+      <circle cx="645" cy="246" r="9" fill="#6a6a6a"/>
+      <rect x="649" y="212" width="16" height="12" rx="3" fill="#5a5a5a"/>
+      <path d="M 657 212 C 660 198 672 196 678 188" stroke="#8b6b3d" stroke-width="4" fill="none" stroke-linecap="round"/>
+      <!-- the fuse is out: a little puff, no spark -->
+      <circle cx="682" cy="182" r="5" fill="#cfcfcf"/>
+      <circle cx="690" cy="174" r="4" fill="#dedede"/>
+      <!-- the no sign -->
+      <circle cx="657" cy="252" r="56" fill="none" stroke="#e63946" stroke-width="9" opacity="0.9"/>
+      <line x1="618" y1="291" x2="696" y2="213" stroke="#e63946" stroke-width="9" stroke-linecap="round" opacity="0.9"/>
+      <!-- the gallery nameplate -->
+      <rect x="607" y="346" width="100" height="26" rx="4" fill="url(#gilt)" stroke="#b8860b" stroke-width="3"/>
+      <text x="657" y="365" font-family="Verdana, sans-serif" font-size="15" font-weight="bold" fill="#5a3d0a" text-anchor="middle">0xFF</text>
+    </g>
+    <ellipse cx="560" cy="350" rx="14" ry="10" fill="#7c5029"/>
+    <ellipse cx="590" cy="330" rx="14" ry="10" fill="#7c5029"/>
+  </g>
+</svg>
