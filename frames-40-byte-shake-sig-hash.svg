@@ -1,0 +1,144 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8ecdf0"/>
+      <stop offset="1" stop-color="#f1f9ff"/>
+    </linearGradient>
+    <radialGradient id="fur" cx="0.45" cy="0.35" r="0.75">
+      <stop offset="0" stop-color="#b07a45"/>
+      <stop offset="1" stop-color="#8a5a2e"/>
+    </radialGradient>
+    <linearGradient id="steel" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#9aa7b6"/>
+      <stop offset="0.45" stop-color="#eef2f7"/>
+      <stop offset="1" stop-color="#7d8a99"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="500" fill="url(#sky)"/>
+
+  <!-- sun -->
+  <circle cx="90" cy="80" r="44" fill="#ffe27a"/>
+  <circle cx="90" cy="80" r="60" fill="#ffe27a" opacity="0.25"/>
+
+  <!-- clouds -->
+  <g fill="#ffffff" opacity="0.95">
+    <circle cx="560" cy="70" r="24"/><circle cx="590" cy="58" r="30"/>
+    <circle cx="622" cy="72" r="22"/><rect x="540" y="70" width="104" height="24" rx="12"/>
+    <circle cx="250" cy="60" r="18"/><circle cx="272" cy="50" r="23"/>
+    <circle cx="296" cy="62" r="17"/><rect x="236" y="62" width="76" height="18" rx="9"/>
+  </g>
+
+  <!-- speed lines -->
+  <g stroke="#ffffff" stroke-width="7" stroke-linecap="round" opacity="0.85">
+    <line x1="30" y1="200" x2="140" y2="200"/>
+    <line x1="60" y1="234" x2="150" y2="234"/>
+    <line x1="25" y1="268" x2="130" y2="268"/>
+  </g>
+
+  <!-- the 40-byte hash: the 32 bytes TXPARAM(0x08) reads, then 8 more -->
+  <g>
+    <rect x="70" y="410" width="14" height="14" rx="3" fill="#3b82f6" stroke="#ffffff" stroke-width="2"/>
+    <rect x="87" y="414" width="14" height="14" rx="3" fill="#3b82f6" stroke="#ffffff" stroke-width="2"/>
+    <rect x="104" y="419" width="14" height="14" rx="3" fill="#3b82f6" stroke="#ffffff" stroke-width="2"/>
+    <rect x="121" y="422" width="14" height="14" rx="3" fill="#3b82f6" stroke="#ffffff" stroke-width="2"/>
+    <rect x="138" y="425" width="14" height="14" rx="3" fill="#3b82f6" stroke="#ffffff" stroke-width="2"/>
+    <rect x="155" y="427" width="14" height="14" rx="3" fill="#3b82f6" stroke="#ffffff" stroke-width="2"/>
+    <rect x="172" y="428" width="14" height="14" rx="3" fill="#3b82f6" stroke="#ffffff" stroke-width="2"/>
+    <rect x="189" y="428" width="14" height="14" rx="3" fill="#3b82f6" stroke="#ffffff" stroke-width="2"/>
+    <rect x="206" y="426" width="14" height="14" rx="3" fill="#3b82f6" stroke="#ffffff" stroke-width="2"/>
+    <rect x="223" y="424" width="14" height="14" rx="3" fill="#3b82f6" stroke="#ffffff" stroke-width="2"/>
+    <rect x="240" y="421" width="14" height="14" rx="3" fill="#3b82f6" stroke="#ffffff" stroke-width="2"/>
+    <rect x="257" y="417" width="14" height="14" rx="3" fill="#3b82f6" stroke="#ffffff" stroke-width="2"/>
+    <rect x="274" y="413" width="14" height="14" rx="3" fill="#3b82f6" stroke="#ffffff" stroke-width="2"/>
+    <rect x="291" y="408" width="14" height="14" rx="3" fill="#3b82f6" stroke="#ffffff" stroke-width="2"/>
+    <rect x="308" y="404" width="14" height="14" rx="3" fill="#3b82f6" stroke="#ffffff" stroke-width="2"/>
+    <rect x="325" y="400" width="14" height="14" rx="3" fill="#3b82f6" stroke="#ffffff" stroke-width="2"/>
+    <rect x="342" y="396" width="14" height="14" rx="3" fill="#3b82f6" stroke="#ffffff" stroke-width="2"/>
+    <rect x="359" y="394" width="14" height="14" rx="3" fill="#3b82f6" stroke="#ffffff" stroke-width="2"/>
+    <rect x="376" y="392" width="14" height="14" rx="3" fill="#3b82f6" stroke="#ffffff" stroke-width="2"/>
+    <rect x="393" y="392" width="14" height="14" rx="3" fill="#3b82f6" stroke="#ffffff" stroke-width="2"/>
+    <rect x="410" y="393" width="14" height="14" rx="3" fill="#3b82f6" stroke="#ffffff" stroke-width="2"/>
+    <rect x="427" y="395" width="14" height="14" rx="3" fill="#3b82f6" stroke="#ffffff" stroke-width="2"/>
+    <rect x="444" y="397" width="14" height="14" rx="3" fill="#3b82f6" stroke="#ffffff" stroke-width="2"/>
+    <rect x="461" y="401" width="14" height="14" rx="3" fill="#3b82f6" stroke="#ffffff" stroke-width="2"/>
+    <rect x="478" y="405" width="14" height="14" rx="3" fill="#3b82f6" stroke="#ffffff" stroke-width="2"/>
+    <rect x="495" y="409" width="14" height="14" rx="3" fill="#3b82f6" stroke="#ffffff" stroke-width="2"/>
+    <rect x="512" y="414" width="14" height="14" rx="3" fill="#3b82f6" stroke="#ffffff" stroke-width="2"/>
+    <rect x="529" y="418" width="14" height="14" rx="3" fill="#3b82f6" stroke="#ffffff" stroke-width="2"/>
+    <rect x="546" y="422" width="14" height="14" rx="3" fill="#3b82f6" stroke="#ffffff" stroke-width="2"/>
+    <rect x="563" y="425" width="14" height="14" rx="3" fill="#3b82f6" stroke="#ffffff" stroke-width="2"/>
+    <rect x="580" y="427" width="14" height="14" rx="3" fill="#3b82f6" stroke="#ffffff" stroke-width="2"/>
+    <rect x="597" y="428" width="14" height="14" rx="3" fill="#3b82f6" stroke="#ffffff" stroke-width="2"/>
+    <rect x="614" y="428" width="14" height="14" rx="3" fill="#f59e0b" stroke="#ffffff" stroke-width="2"/>
+    <rect x="631" y="427" width="14" height="14" rx="3" fill="#f59e0b" stroke="#ffffff" stroke-width="2"/>
+    <rect x="648" y="424" width="14" height="14" rx="3" fill="#f59e0b" stroke="#ffffff" stroke-width="2"/>
+    <rect x="665" y="421" width="14" height="14" rx="3" fill="#f59e0b" stroke="#ffffff" stroke-width="2"/>
+    <rect x="682" y="417" width="14" height="14" rx="3" fill="#f59e0b" stroke="#ffffff" stroke-width="2"/>
+    <rect x="699" y="413" width="14" height="14" rx="3" fill="#f59e0b" stroke="#ffffff" stroke-width="2"/>
+    <rect x="716" y="409" width="14" height="14" rx="3" fill="#f59e0b" stroke="#ffffff" stroke-width="2"/>
+    <rect x="733" y="404" width="14" height="14" rx="3" fill="#f59e0b" stroke="#ffffff" stroke-width="2"/>
+  </g>
+  <text x="300" y="478" font-family="Verdana, sans-serif" font-size="20" font-weight="bold" fill="#1e3a8a" text-anchor="middle">32 bytes</text>
+  <text x="680" y="478" font-family="Verdana, sans-serif" font-size="20" font-weight="bold" fill="#b45309" text-anchor="middle">+8</text>
+
+  <g transform="rotate(-8 360 220)">
+    <!-- back wing -->
+    <path d="M 345 162 C 315 102 265 52 202 48 C 230 66 232 78 218 89 C 250 93 260 104 246 117 C 278 120 286 132 274 146 C 302 146 320 155 332 172 Z"
+          fill="#e7eef6" stroke="#c3cfdc" stroke-width="3"/>
+    <!-- legs -->
+    <g fill="#7c5029">
+      <rect x="242" y="280" width="28" height="44" rx="13"/>
+      <rect x="286" y="286" width="28" height="44" rx="13"/>
+      <rect x="372" y="286" width="28" height="44" rx="13"/>
+      <rect x="412" y="278" width="28" height="44" rx="13"/>
+    </g>
+    <!-- body -->
+    <ellipse cx="330" cy="230" rx="152" ry="84" fill="url(#fur)"/>
+    <ellipse cx="345" cy="272" rx="108" ry="36" fill="#bf8b55" opacity="0.7"/>
+    <path d="M 230 190 q 12 -10 24 0 M 280 170 q 12 -10 24 0 M 210 235 q 12 -10 24 0" stroke="#7c5029" stroke-width="3" fill="none" stroke-linecap="round" opacity="0.6"/>
+    <!-- scarf tail -->
+    <path d="M 426 196 C 380 168 340 186 298 166 C 280 158 264 140 242 136 C 260 156 276 174 298 186 C 340 204 384 212 426 220 Z" fill="#7c3aed"/>
+    <!-- head -->
+    <rect x="408" y="138" width="142" height="118" rx="48" fill="url(#fur)"/>
+    <rect x="498" y="172" width="80" height="80" rx="32" fill="#8d5d30"/>
+    <circle cx="448" cy="140" r="17" fill="#7c5029"/>
+    <circle cx="448" cy="141" r="8" fill="#55341a"/>
+    <rect x="404" y="190" width="26" height="62" rx="10" fill="#7c3aed"/>
+    <!-- goggles -->
+    <path d="M 432 158 L 540 148" stroke="#4a4a4a" stroke-width="7" stroke-linecap="round"/>
+    <circle cx="472" cy="154" r="15" fill="#a8e6ff" stroke="#4a4a4a" stroke-width="5"/>
+    <circle cx="508" cy="150" r="15" fill="#a8e6ff" stroke="#4a4a4a" stroke-width="5"/>
+    <circle cx="467" cy="149" r="4" fill="#ffffff"/>
+    <circle cx="503" cy="145" r="4" fill="#ffffff"/>
+    <!-- eye -->
+    <ellipse cx="510" cy="184" rx="7" ry="8.5" fill="#1d120a"/>
+    <circle cx="512.5" cy="181" r="2.6" fill="#ffffff"/>
+    <!-- nose and smile -->
+    <ellipse cx="568" cy="194" rx="10" ry="7" fill="#3b2614"/>
+    <path d="M 546 230 q 11 9 24 0" stroke="#3b2614" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+    <ellipse cx="525" cy="218" rx="13" ry="7.5" fill="#f08c8c" opacity="0.55"/>
+    <!-- front wing -->
+    <path d="M 325 166 C 285 106 228 64 158 66 C 188 82 192 94 176 106 C 212 108 222 120 206 133 C 242 135 252 147 238 161 C 270 160 296 166 318 182 Z"
+          fill="#ffffff" stroke="#c3cfdc" stroke-width="3"/>
+    <path d="M 280 140 C 250 120 220 108 190 102 M 292 156 C 262 142 242 136 216 131" stroke="#d5dee8" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+    <!-- paws -->
+    <ellipse cx="560" cy="272" rx="13" ry="9" fill="#7c5029"/>
+  </g>
+
+  <!-- the shaker, held up and shaken -->
+  <g transform="rotate(18 640 250)">
+    <rect x="610" y="196" width="62" height="20" rx="6" fill="#5b6675"/>
+    <path d="M 612 214 L 670 214 L 662 318 L 620 318 Z" fill="url(#steel)" stroke="#5b6675" stroke-width="3"/>
+    <rect x="626" y="180" width="30" height="20" rx="8" fill="#5b6675"/>
+    <text x="641" y="272" font-family="Verdana, sans-serif" font-size="11" font-weight="bold" fill="#1f2937" text-anchor="middle">SHAKE</text>
+    <text x="641" y="288" font-family="Verdana, sans-serif" font-size="11" font-weight="bold" fill="#1f2937" text-anchor="middle">256</text>
+  </g>
+  <ellipse cx="596" cy="262" rx="14" ry="10" fill="#7c5029"/>
+  <!-- shake marks -->
+  <g stroke="#475569" stroke-width="4" stroke-linecap="round" fill="none">
+    <path d="M 700 190 q 12 -8 18 4"/>
+    <path d="M 712 214 q 14 -6 18 8"/>
+    <path d="M 588 180 q -10 -10 -20 -2"/>
+  </g>
+</svg>
