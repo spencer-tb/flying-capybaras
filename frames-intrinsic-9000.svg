@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7cc4ff"/>
+      <stop offset="0.6" stop-color="#bfe3ff"/>
+      <stop offset="1" stop-color="#eef8ff"/>
+    </linearGradient>
+    <radialGradient id="fur" cx="0.45" cy="0.35" r="0.75">
+      <stop offset="0" stop-color="#b07a45"/>
+      <stop offset="1" stop-color="#8a5a2e"/>
+    </radialGradient>
+  </defs>
+
+  <rect width="800" height="500" fill="url(#sky)"/>
+
+  <!-- clouds -->
+  <g fill="#ffffff" opacity="0.95">
+    <circle cx="110" cy="80" r="22"/><circle cx="138" cy="68" r="28"/>
+    <circle cx="168" cy="82" r="20"/><rect x="90" y="80" width="98" height="22" rx="11"/>
+    <circle cx="610" cy="430" r="18"/><circle cx="634" cy="420" r="24"/>
+    <circle cx="660" cy="432" r="17"/><rect x="594" y="432" width="84" height="18" rx="9"/>
+  </g>
+
+  <!-- signpost ahead: the next devnet -->
+  <g>
+    <rect x="712" y="110" width="10" height="260" rx="4" fill="#6b4423"/>
+    <path d="M 722 118 L 798 118 L 798 178 L 722 178 Z" fill="#7c3aed"/>
+    <text x="760" y="142" font-family="Verdana, sans-serif" font-size="13" font-weight="bold" fill="#ffffff" text-anchor="middle">devnet</text>
+    <text x="760" y="166" font-family="Verdana, sans-serif" font-size="18" font-weight="bold" fill="#ffffff" text-anchor="middle">2</text>
+  </g>
+
+  <!-- the 3000 weight it no longer carries, falling away -->
+  <g transform="rotate(14 150 400)">
+    <path d="M 120 372 L 180 372 L 196 440 L 104 440 Z" fill="#475569"/>
+    <rect x="136" y="356" width="28" height="18" rx="6" fill="none" stroke="#475569" stroke-width="6"/>
+    <text x="150" y="420" font-family="Verdana, sans-serif" font-size="20" font-weight="bold" fill="#ffffff" text-anchor="middle">3000</text>
+  </g>
+  <g stroke="#64748b" stroke-width="4" stroke-linecap="round" opacity="0.7">
+    <line x1="130" y1="330" x2="124" y2="300"/>
+    <line x1="160" y1="326" x2="160" y2="294"/>
+    <line x1="190" y1="332" x2="196" y2="302"/>
+  </g>
+
+  <g transform="rotate(-6 380 210)">
+    <!-- back wing -->
+    <path d="M 365 152 C 335 92 285 42 222 38 C 250 56 252 68 238 79 C 270 83 280 94 266 107 C 298 110 306 122 294 136 C 322 136 340 145 352 162 Z"
+          fill="#e7eef6" stroke="#c3cfdc" stroke-width="3"/>
+    <!-- legs, stretched back -->
+    <g fill="#7c5029">
+      <rect x="250" y="262" width="44" height="26" rx="13"/>
+      <rect x="290" y="276" width="44" height="26" rx="13"/>
+      <rect x="402" y="278" width="28" height="44" rx="13"/>
+      <rect x="440" y="270" width="28" height="44" rx="13"/>
+    </g>
+    <!-- body -->
+    <ellipse cx="350" cy="220" rx="152" ry="80" fill="url(#fur)"/>
+    <ellipse cx="365" cy="260" rx="108" ry="34" fill="#bf8b55" opacity="0.7"/>
+    <path d="M 250 182 q 12 -10 24 0 M 300 162 q 12 -10 24 0 M 232 226 q 12 -10 24 0" stroke="#7c5029" stroke-width="3" fill="none" stroke-linecap="round" opacity="0.6"/>
+    <!-- scarf tail -->
+    <path d="M 446 186 C 400 158 360 176 318 156 C 300 148 284 130 262 126 C 280 146 296 164 318 176 C 360 194 404 202 446 210 Z" fill="#dc2626"/>
+    <!-- head -->
+    <rect x="428" y="128" width="142" height="118" rx="48" fill="url(#fur)"/>
+    <rect x="518" y="162" width="80" height="80" rx="32" fill="#8d5d30"/>
+    <circle cx="468" cy="130" r="17" fill="#7c5029"/>
+    <circle cx="468" cy="131" r="8" fill="#55341a"/>
+    <rect x="424" y="180" width="26" height="62" rx="10" fill="#dc2626"/>
+    <!-- determined eye -->
+    <ellipse cx="530" cy="176" rx="7" ry="8.5" fill="#1d120a"/>
+    <circle cx="532.5" cy="173" r="2.6" fill="#ffffff"/>
+    <path d="M 516 160 L 544 164" stroke="#55341a" stroke-width="4" stroke-linecap="round"/>
+    <!-- nose and smile -->
+    <ellipse cx="588" cy="184" rx="10" ry="7" fill="#3b2614"/>
+    <path d="M 566 220 q 11 9 24 0" stroke="#3b2614" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+    <ellipse cx="545" cy="208" rx="13" ry="7.5" fill="#f08c8c" opacity="0.55"/>
+    <!-- front wing -->
+    <path d="M 345 156 C 305 96 248 54 178 56 C 208 72 212 84 196 96 C 232 98 242 110 226 123 C 262 125 272 137 258 151 C 290 150 316 156 338 172 Z"
+          fill="#ffffff" stroke="#c3cfdc" stroke-width="3"/>
+    <path d="M 300 130 C 270 110 240 98 210 92 M 312 146 C 282 132 262 126 236 121" stroke="#d5dee8" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+    <!-- paw holding the new price tag string -->
+    <path d="M 560 250 C 600 250 630 236 652 222" stroke="#7c5029" stroke-width="22" stroke-linecap="round" fill="none"/>
+    <ellipse cx="658" cy="218" rx="14" ry="11" fill="#7c5029"/>
+  </g>
+
+
+  <!-- the new price tag on its string -->
+  <path d="M 672 214 C 676 250 668 286 660 312" stroke="#8a7a55" stroke-width="3" fill="none"/>
+  <g transform="rotate(8 650 340)">
+    <path d="M 600 312 L 690 312 L 708 340 L 690 368 L 600 368 Z" fill="#fde68a" stroke="#d97706" stroke-width="3"/>
+    <circle cx="690" cy="340" r="5" fill="#d97706"/>
+    <text x="640" y="348" font-family="Verdana, sans-serif" font-size="22" font-weight="bold" fill="#92400e" text-anchor="middle">9000</text>
+  </g>
+
+  <!-- lightness sparkles -->
+  <g fill="#ffffff">
+    <path d="M 270 70 l 5 14 l 14 5 l -14 5 l -5 14 l -5 -14 l -14 -5 l 14 -5 Z"/>
+    <path d="M 610 70 l 4 10 l 10 4 l -10 4 l -4 10 l -4 -10 l -10 -4 l 10 -4 Z"/>
+  </g>
+</svg>
