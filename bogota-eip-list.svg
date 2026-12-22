@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7cc4f0"/><stop offset="1" stop-color="#fdebc8"/></linearGradient>
+    <linearGradient id="fur" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b98350"/><stop offset="1" stop-color="#8f5f36"/></linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#sky)"/>
+  <circle cx="690" cy="85" r="42" fill="#ffe08a"/>
+  <g fill="#fff" opacity=".9">
+    <ellipse cx="120" cy="90" rx="62" ry="20"/><ellipse cx="155" cy="76" rx="40" ry="20"/>
+    <ellipse cx="560" cy="60" rx="52" ry="15"/><ellipse cx="590" cy="50" rx="30" ry="14"/>
+  </g>
+  <!-- Andes behind Bogota -->
+  <path d="M0 400 L110 290 L200 360 L330 260 L450 370 L570 280 L690 365 L800 300 L800 500 L0 500Z" fill="#5f8f6b"/>
+  <path d="M0 440 L160 380 L340 430 L520 385 L800 430 L800 500 L0 500Z" fill="#47734f"/>
+  <!-- church on the hill -->
+  <g transform="translate(318 232)"><rect x="0" y="14" width="24" height="18" fill="#fff"/><rect x="8" y="0" width="8" height="16" fill="#fff"/><path d="M6 0 L12 -10 L18 0Z" fill="#c8553d"/></g>
+  <!-- sign board -->
+  <g transform="translate(520 130)">
+    <rect x="28" y="190" width="12" height="150" fill="#7a5230"/><rect x="190" y="190" width="12" height="150" fill="#7a5230"/>
+    <rect width="230" height="200" rx="10" fill="#fff8e7" stroke="#7a5230" stroke-width="8"/>
+    <text x="115" y="44" font-family="Georgia,serif" font-size="28" font-weight="bold" text-anchor="middle" fill="#4a3018">Bogota</text>
+    <line x1="24" y1="58" x2="206" y2="58" stroke="#7a5230" stroke-width="3"/>
+    <text x="115" y="94" font-family="Georgia,serif" font-size="20" text-anchor="middle" fill="#a89a86">None yet.</text>
+    <line x1="66" y1="88" x2="164" y2="88" stroke="#c8553d" stroke-width="4"/>
+    <text x="28" y="142" font-family="Georgia,serif" font-size="24" fill="#4a3018">• EIP-8141</text>
+  </g>
+  <!-- flying capybara with a paint brush -->
+  <g transform="translate(120 175) rotate(-6 170 90)">
+    <path d="M60 80 C0 60 -30 90 -62 78 C-34 118 6 122 62 116Z" fill="#d8413a"/>
+    <ellipse cx="150" cy="105" rx="112" ry="58" fill="url(#fur)"/>
+    <path d="M118 66 C84 -14 28 -8 12 12 C54 16 76 44 100 82Z" fill="#fff" stroke="#d5dbe3" stroke-width="3"/>
+    <path d="M160 62 C146 -22 92 -34 68 -18 C108 -2 122 32 138 74Z" fill="#fff" stroke="#d5dbe3" stroke-width="3"/>
+    <rect x="72" y="146" width="22" height="34" rx="10" fill="#80532e"/><rect x="112" y="152" width="22" height="34" rx="10" fill="#80532e"/>
+    <rect x="224" y="38" width="100" height="76" rx="34" fill="#b07a48"/>
+    <rect x="284" y="60" width="50" height="50" rx="20" fill="#97673c"/>
+    <ellipse cx="242" cy="38" rx="13" ry="12" fill="#80532e"/><ellipse cx="242" cy="40" rx="6" ry="6" fill="#d9a77a"/>
+    <circle cx="276" cy="62" r="7" fill="#231509"/><circle cx="278.500" cy="59.500" r="2.300" fill="#fff"/>
+    <ellipse cx="326" cy="74" rx="5" ry="6" fill="#3b2413"/>
+    <path d="M300 98 Q314 107 328 96" fill="none" stroke="#3b2413" stroke-width="3" stroke-linecap="round"/>
+    <ellipse cx="288" cy="86" rx="9" ry="6" fill="#e59a86" opacity=".7"/>
+    <path d="M206 130 Q262 170 322 146" fill="none" stroke="#80532e" stroke-width="20" stroke-linecap="round"/>
+    <g transform="translate(322 146) rotate(-14)"><rect x="-8" y="-5" width="76" height="9" rx="4" fill="#e0b15c"/><rect x="66" y="-8" width="12" height="15" fill="#aab2bc"/><path d="M78 -9 Q104 -6 108 2 Q96 8 78 8Z" fill="#4a3018"/></g>
+  </g>
+</svg>
